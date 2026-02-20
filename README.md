@@ -72,7 +72,7 @@ These signals are treated as **outcomes or context variables**, not causal drive
 pip install pandas numpy matplotlib seaborn librosa scipy
 ```
 
-3. Run the notebook (`.ipynb`)
+3. Run the notebook [./analytics.ipynb](`.ipynb`)
 - Audio analysis uses first 60s of video audio files
 - Retention spikes are estimated
 
